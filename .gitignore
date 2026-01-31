@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+
+# DLT
+.dlt/
+load/
+
+# Logs
+logs/
+*.log
+
+# Artifacts
+hubspot-deals-submission.zip
+test_results.txt
+run_tests_debug.py
